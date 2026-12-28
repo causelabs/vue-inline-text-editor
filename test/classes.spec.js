@@ -2,6 +2,15 @@ import { getComponentWrapper } from './utils.js'
 
 describe('VueInlineTextEditor classes tests', () => {
 
+  it('applies custom classes only to the input', () => {
+    const wrapper = getComponentWrapper({ inputClass: 'custom-input' })
+
+    wrapper.find('span').trigger('click')
+
+    expect(wrapper.find('input').attributes('class')).toContain('custom-input')
+    expect(wrapper.find('div.inline-editor').attributes('class')).not.toContain('custom-input')
+  })
+
   it('does not include the hover-effects class if attribute is false', () => {
     const wrapper = getComponentWrapper({ 'hover-effects': false })
 
