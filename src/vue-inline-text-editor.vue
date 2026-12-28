@@ -3,6 +3,7 @@
         <div v-if="editingValue !== null">
             <input
                 type="text"
+                :class="inputClass"
                 v-model="editingValue"
                 :error-messages="textValidationErrors"
                 @change="emitChange"
@@ -60,6 +61,10 @@ export default {
         hoverEffects: {
             type: Boolean,
             default: false
+        },
+        inputClass: {
+            type: [String, Array, Object],
+            default: null
         },
         maxLength: {
             type: Number,

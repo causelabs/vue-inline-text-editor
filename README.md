@@ -101,6 +101,7 @@ new Vue({
 | currency-symbol | string | For currency values, the symbol to display | $ |
 | disabled | boolean | If true, the field cannot be edited | false |
 | hover-effects | boolean | If true, display a hover state | false |
+| input-class | string, array or object | Classes applied to the text input while editing | null |
 | max-length | integer | The maximum string length to allow | null |
 | min-length | integer | The minimum string length to allow | null |
 | placeholder | string | Placeholder text to display | null |
